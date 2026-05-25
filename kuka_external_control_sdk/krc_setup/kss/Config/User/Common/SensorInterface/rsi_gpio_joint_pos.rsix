@@ -58,12 +58,31 @@
             <Parameter IsPublic="true" Name="MaxA4" ParamId="3" ParamValue="180" />
             <Parameter IsPublic="true" Name="MaxA5" ParamId="4" ParamValue="180" />
             <Parameter IsPublic="true" Name="MaxA6" ParamId="5" ParamValue="180" />
-            <Parameter IsPublic="true" Name="MaxE1" ParamId="6" ParamValue="6" />
+            <Parameter IsPublic="true" Name="MaxE1" ParamId="6" ParamValue="2000" />
             <Parameter IsPublic="true" Name="MaxE2" ParamId="7" ParamValue="6" />
             <Parameter IsPublic="true" Name="MaxE3" ParamId="8" ParamValue="6" />
             <Parameter IsPublic="true" Name="MaxE4" ParamId="9" ParamValue="6" />
             <Parameter IsPublic="true" Name="MaxE5" ParamId="10" ParamValue="6" />
             <Parameter IsPublic="true" Name="MaxE6" ParamId="11" ParamValue="6" />
+         </Parameters>
+      </RsiObject>
+      <RsiObject ObjTypeId="87" ObjType="AxisCorrExt" ObjId="AxisCorrExt_1">
+         <Inputs>
+            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="7" />
+         </Inputs>
+         <Parameters>
+            <Parameter IsPublic="true" Name="LowerLimE1" ParamId="0" ParamValue="-1000" />
+            <Parameter IsPublic="true" Name="LowerLimE2" ParamId="1" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE3" ParamId="2" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE4" ParamId="3" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE5" ParamId="4" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE6" ParamId="5" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="UpperLimE1" ParamId="6" ParamValue="1000" />
+            <Parameter IsPublic="true" Name="UpperLimE2" ParamId="7" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE3" ParamId="8" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE4" ParamId="9" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE5" ParamId="10" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE6" ParamId="11" ParamValue="5" />
          </Parameters>
       </RsiObject>
       <RsiObject ObjTypeId="43" ObjType="DigOut" ObjId="DigOut_1">
@@ -80,7 +99,7 @@
       </RsiObject>
       <RsiObject ObjTypeId="14" ObjType="Map2DigOut" ObjId="Map2DigOut_1">
          <Inputs>
-            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="7" />
+            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="8" />
          </Inputs>
          <Parameters>
             <Parameter Name="Index" ParamId="0" ParamValue="2000" />
@@ -2483,12 +2502,31 @@
             <DoubleParameter Name="MaxA4" CanBeSetFromKrl="true" Value="180" />
             <DoubleParameter Name="MaxA5" CanBeSetFromKrl="true" Value="180" />
             <DoubleParameter Name="MaxA6" CanBeSetFromKrl="true" Value="180" />
-            <DoubleParameter Name="MaxE1" CanBeSetFromKrl="true" Value="6" />
+            <DoubleParameter Name="MaxE1" CanBeSetFromKrl="true" Value="2000" />
             <DoubleParameter Name="MaxE2" CanBeSetFromKrl="true" Value="6" />
             <DoubleParameter Name="MaxE3" CanBeSetFromKrl="true" Value="6" />
             <DoubleParameter Name="MaxE4" CanBeSetFromKrl="true" Value="6" />
             <DoubleParameter Name="MaxE5" CanBeSetFromKrl="true" Value="6" />
             <DoubleParameter Name="MaxE6" CanBeSetFromKrl="true" Value="6" />
+         </Parameters>
+      </Construct>
+      <Construct Name="AxisCorrExt_1" BlueprintName="AxisCorrExt" BlueprintCollection="RSI" Location="400,453.1">
+         <Inputs>
+            <Input Name="CorrE1" SourceObject="Ethernet_1" SourcePort="Out8" Points="178.516666666667,229.5;186.516666666667,229.5;194.516666666667,229.5;194.516666666667,472.6;366,472.6;382,472.6" />
+         </Inputs>
+         <Parameters>
+            <DoubleParameter Name="LowerLimE1" CanBeSetFromKrl="true" Value="-1000" />
+            <DoubleParameter Name="LowerLimE2" CanBeSetFromKrl="true" Value="-5" />
+            <DoubleParameter Name="LowerLimE3" CanBeSetFromKrl="true" Value="-5" />
+            <DoubleParameter Name="LowerLimE4" CanBeSetFromKrl="true" Value="-5" />
+            <DoubleParameter Name="LowerLimE5" CanBeSetFromKrl="true" Value="-5" />
+            <DoubleParameter Name="LowerLimE6" CanBeSetFromKrl="true" Value="-5" />
+            <DoubleParameter Name="UpperLimE1" CanBeSetFromKrl="true" Value="1000" />
+            <DoubleParameter Name="UpperLimE2" CanBeSetFromKrl="true" Value="5" />
+            <DoubleParameter Name="UpperLimE3" CanBeSetFromKrl="true" Value="5" />
+            <DoubleParameter Name="UpperLimE4" CanBeSetFromKrl="true" Value="5" />
+            <DoubleParameter Name="UpperLimE5" CanBeSetFromKrl="true" Value="5" />
+            <DoubleParameter Name="UpperLimE6" CanBeSetFromKrl="true" Value="5" />
          </Parameters>
       </Construct>
       <Construct Name="DigOut_1" BlueprintName="DigOut" BlueprintCollection="RSI" Location="0,370">
