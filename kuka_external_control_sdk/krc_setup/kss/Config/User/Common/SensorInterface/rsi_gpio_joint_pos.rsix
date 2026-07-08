@@ -66,25 +66,6 @@
             <Parameter IsPublic="true" Name="MaxE6" ParamId="11" ParamValue="6" />
          </Parameters>
       </RsiObject>
-      <RsiObject ObjTypeId="87" ObjType="AxisCorrExt" ObjId="AxisCorrExt_1">
-         <Inputs>
-            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="7" />
-         </Inputs>
-         <Parameters>
-            <Parameter IsPublic="true" Name="LowerLimE1" ParamId="0" ParamValue="-1000" />
-            <Parameter IsPublic="true" Name="LowerLimE2" ParamId="1" ParamValue="-5" />
-            <Parameter IsPublic="true" Name="LowerLimE3" ParamId="2" ParamValue="-5" />
-            <Parameter IsPublic="true" Name="LowerLimE4" ParamId="3" ParamValue="-5" />
-            <Parameter IsPublic="true" Name="LowerLimE5" ParamId="4" ParamValue="-5" />
-            <Parameter IsPublic="true" Name="LowerLimE6" ParamId="5" ParamValue="-5" />
-            <Parameter IsPublic="true" Name="UpperLimE1" ParamId="6" ParamValue="1000" />
-            <Parameter IsPublic="true" Name="UpperLimE2" ParamId="7" ParamValue="5" />
-            <Parameter IsPublic="true" Name="UpperLimE3" ParamId="8" ParamValue="5" />
-            <Parameter IsPublic="true" Name="UpperLimE4" ParamId="9" ParamValue="5" />
-            <Parameter IsPublic="true" Name="UpperLimE5" ParamId="10" ParamValue="5" />
-            <Parameter IsPublic="true" Name="UpperLimE6" ParamId="11" ParamValue="5" />
-         </Parameters>
-      </RsiObject>
       <RsiObject ObjTypeId="43" ObjType="DigOut" ObjId="DigOut_1">
          <Parameters>
             <Parameter Name="Index" ParamId="0" ParamValue="2000" />
@@ -99,7 +80,7 @@
       </RsiObject>
       <RsiObject ObjTypeId="14" ObjType="Map2DigOut" ObjId="Map2DigOut_1">
          <Inputs>
-            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="8" />
+            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="7" />
          </Inputs>
          <Parameters>
             <Parameter Name="Index" ParamId="0" ParamValue="2000" />
@@ -110,6 +91,25 @@
          <Parameters>
             <Parameter Name="Index" ParamId="0" ParamValue="2001" />
             <Parameter Name="DataType" ParamId="1" ParamValue="0" />
+         </Parameters>
+      </RsiObject>
+      <RsiObject ObjTypeId="87" ObjType="AxisCorrExt" ObjId="AxisCorrExt_1">
+         <Inputs>
+            <Input InIdx="0" OutObjId="Ethernet_1" OutIdx="8" />
+         </Inputs>
+         <Parameters>
+            <Parameter IsPublic="true" Name="LowerLimE1" ParamId="0" ParamValue="-1000" />
+            <Parameter IsPublic="true" Name="LowerLimE2" ParamId="1" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE3" ParamId="2" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE4" ParamId="3" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE5" ParamId="4" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="LowerLimE6" ParamId="5" ParamValue="-5" />
+            <Parameter IsPublic="true" Name="UpperLimE1" ParamId="6" ParamValue="1000" />
+            <Parameter IsPublic="true" Name="UpperLimE2" ParamId="7" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE3" ParamId="8" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE4" ParamId="9" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE5" ParamId="10" ParamValue="5" />
+            <Parameter IsPublic="true" Name="UpperLimE6" ParamId="11" ParamValue="5" />
          </Parameters>
       </RsiObject>
    </RsiObjects>
@@ -2467,12 +2467,12 @@
       </Construct>
       <Construct Name="AxisCorr_1" BlueprintName="AxisCorr" BlueprintCollection="RSI" Location="804,468">
          <Inputs>
-            <Input Name="CorrA1" SourceObject="Ethernet_1" SourcePort="Out2" Points="578.516666666667,419.5;634.516666666667,419.5;690.516666666667,419.5;690.516666666667,487.5;770,487.5;786,487.5" />
-            <Input Name="CorrA2" SourceObject="Ethernet_1" SourcePort="Out3" Points="578.516666666667,449.5;626.516666666667,449.5;674.516666666667,449.5;674.516666666667,517.5;770,517.5;786,517.5" />
-            <Input Name="CorrA3" SourceObject="Ethernet_1" SourcePort="Out4" Points="578.516666666667,479.5;618.516666666667,479.5;658.516666666667,479.5;658.516666666667,547.5;770,547.5;786,547.5" />
-            <Input Name="CorrA4" SourceObject="Ethernet_1" SourcePort="Out5" Points="578.516666666667,509.5;610.516666666667,509.5;642.516666666667,509.5;642.516666666667,577.5;770,577.5;786,577.5" />
-            <Input Name="CorrA5" SourceObject="Ethernet_1" SourcePort="Out6" Points="578.516666666667,539.5;602.516666666667,539.5;626.516666666667,539.5;626.516666666667,607.5;770,607.5;786,607.5" />
-            <Input Name="CorrA6" SourceObject="Ethernet_1" SourcePort="Out7" Points="578.516666666667,569.5;594.516666666667,569.5;610.516666666667,569.5;610.516666666667,637.5;770,637.5;786,637.5" />
+            <Input Name="CorrA1" SourceObject="Ethernet_1" SourcePort="Out2" Points="578.516666666667,419.5;642.516666666667,419.5;706.516666666667,419.5;706.516666666667,487.5;770,487.5;786,487.5" />
+            <Input Name="CorrA2" SourceObject="Ethernet_1" SourcePort="Out3" Points="578.516666666667,449.5;634.516666666667,449.5;690.516666666667,449.5;690.516666666667,517.5;770,517.5;786,517.5" />
+            <Input Name="CorrA3" SourceObject="Ethernet_1" SourcePort="Out4" Points="578.516666666667,479.5;626.516666666667,479.5;674.516666666667,479.5;674.516666666667,547.5;770,547.5;786,547.5" />
+            <Input Name="CorrA4" SourceObject="Ethernet_1" SourcePort="Out5" Points="578.516666666667,509.5;618.516666666667,509.5;658.516666666667,509.5;658.516666666667,577.5;770,577.5;786,577.5" />
+            <Input Name="CorrA5" SourceObject="Ethernet_1" SourcePort="Out6" Points="578.516666666667,539.5;610.516666666667,539.5;642.516666666667,539.5;642.516666666667,607.5;770,607.5;786,607.5" />
+            <Input Name="CorrA6" SourceObject="Ethernet_1" SourcePort="Out7" Points="578.516666666667,569.5;602.516666666667,569.5;626.516666666667,569.5;626.516666666667,637.5;770,637.5;786,637.5" />
          </Inputs>
          <Parameters>
             <DoubleParameter Name="LowerLimA1" CanBeSetFromKrl="true" Value="-180" />
@@ -2510,9 +2510,32 @@
             <DoubleParameter Name="MaxE6" CanBeSetFromKrl="true" Value="6" />
          </Parameters>
       </Construct>
-      <Construct Name="AxisCorrExt_1" BlueprintName="AxisCorrExt" BlueprintCollection="RSI" Location="400,453.1">
+      <Construct Name="DigOut_1" BlueprintName="DigOut" BlueprintCollection="RSI" Location="0,370">
+         <Parameters>
+            <IntParameter Name="Index" Value="2000" />
+         </Parameters>
+      </Construct>
+      <Construct Name="DigIn_1" BlueprintName="DigIn" BlueprintCollection="RSI" Location="0,486">
+         <Parameters>
+            <IntParameter Name="Index" Value="2000" />
+         </Parameters>
+      </Construct>
+      <Construct Name="Map2DigOut_1" BlueprintName="Map2DigOut" BlueprintCollection="RSI" Location="800,823.1">
          <Inputs>
-            <Input Name="CorrE1" SourceObject="Ethernet_1" SourcePort="Out8" Points="178.516666666667,229.5;186.516666666667,229.5;194.516666666667,229.5;194.516666666667,472.6;366,472.6;382,472.6" />
+            <Input Name="In1" SourceObject="Ethernet_1" SourcePort="Out8" Points="578.516666666667,599.5;594.516666666667,599.5;610.516666666667,599.5;610.516666666667,842.6;766,842.6;782,842.6" />
+         </Inputs>
+         <Parameters>
+            <IntParameter Name="Index" Value="2000" />
+         </Parameters>
+      </Construct>
+      <Construct Name="DigIn_2" BlueprintName="DigIn" BlueprintCollection="RSI" Location="0,606">
+         <Parameters>
+            <IntParameter Name="Index" Value="2001" />
+         </Parameters>
+      </Construct>
+      <Construct Name="AxisCorrExt_1" BlueprintName="AxisCorrExt" BlueprintCollection="RSI" Location="804,942">
+         <Inputs>
+            <Input Name="CorrE1" SourceObject="Ethernet_1" SourcePort="Out9" Points="578.516666666667,629.5;586.516666666667,629.5;594.516666666667,629.5;594.516666666667,961.5;770,961.5;786,961.5" />
          </Inputs>
          <Parameters>
             <DoubleParameter Name="LowerLimE1" CanBeSetFromKrl="true" Value="-1000" />
@@ -2527,29 +2550,6 @@
             <DoubleParameter Name="UpperLimE4" CanBeSetFromKrl="true" Value="5" />
             <DoubleParameter Name="UpperLimE5" CanBeSetFromKrl="true" Value="5" />
             <DoubleParameter Name="UpperLimE6" CanBeSetFromKrl="true" Value="5" />
-         </Parameters>
-      </Construct>
-      <Construct Name="DigOut_1" BlueprintName="DigOut" BlueprintCollection="RSI" Location="0,370">
-         <Parameters>
-            <IntParameter Name="Index" Value="2000" />
-         </Parameters>
-      </Construct>
-      <Construct Name="DigIn_1" BlueprintName="DigIn" BlueprintCollection="RSI" Location="0,486">
-         <Parameters>
-            <IntParameter Name="Index" Value="2000" />
-         </Parameters>
-      </Construct>
-      <Construct Name="Map2DigOut_1" BlueprintName="Map2DigOut" BlueprintCollection="RSI" Location="800,823.1">
-         <Inputs>
-            <Input Name="In1" SourceObject="Ethernet_1" SourcePort="Out8" Points="578.516666666667,599.5;586.516666666667,599.5;594.516666666667,599.5;594.516666666667,842.6;766,842.6;782,842.6" />
-         </Inputs>
-         <Parameters>
-            <IntParameter Name="Index" Value="2000" />
-         </Parameters>
-      </Construct>
-      <Construct Name="DigIn_2" BlueprintName="DigIn" BlueprintCollection="RSI" Location="0,606">
-         <Parameters>
-            <IntParameter Name="Index" Value="2001" />
          </Parameters>
       </Construct>
    </Constructs>
